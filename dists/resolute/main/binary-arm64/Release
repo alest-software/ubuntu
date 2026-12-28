@@ -1,17 +1,17 @@
-Date: Fri, 20 Nov 2026 03:25:25 +0000
+Date: Mon, 28 Dec 2026 16:38:07 +0000
 MD5Sum:
  b7d8949eb104b647c4a1f8f23a2caf62             1254 Packages
- 85e72778b038ed6529187acb671c36a4              588 Packages.gz
- 24ed13d982e672551c8981520a83ab7f               38 Release
+ e99fa506ffd1abf5acd5c626b3700067              588 Packages.gz
+ fe0d6f908a1302ac34ae258b80d6bc96               38 Release
 SHA1:
  ae4a7127c79a37a79e794b79bd0a62895cf1fb30             1254 Packages
- 6cdecff07ce986f4ac2c570aa0aeb6bc0c14f270              588 Packages.gz
- e150c6b3b95202356ef6eef100e7768539f1e011               38 Release
+ d1706377a3a70d0f1af7bef54322ee054796334b              588 Packages.gz
+ 0d365b6094cb715ecf57f9443c16d8079ba914a2               38 Release
 SHA256:
  85cc7bdef235cd4a6dd91b3e9ac610d12f981e12ba5c3631ef07eae3c269aa76             1254 Packages
- 77d4b1df4739d35b0dae5175fb33ebe537ceae1ac411e28df8a2b09c4cb1327f              588 Packages.gz
- 1dd3fe4d728356707c6435a634f03e3364f9db5d92cf05c480e43bdd215da817               38 Release
+ c47bf62f13ff67caed2a8eb00edadb20bdb896c1e6512f55979d303febee4cb7              588 Packages.gz
+ 77db4d69f8c7d5538efab894fae0c191c1494fd3c810ee208e7aa7f34723aca6               38 Release
 SHA512:
  71918f400dea29541fd9ed720180f65fe5b2dc2903b2c2085a25a68739fc61997400d18b866839d0e663cf153d321bec1925afec70e35dc1916b1772390dac06             1254 Packages
- ecc6e247a5180c5acb5d3a3abf38df0b313863a5f4b0a1cffb7c02f58a71de13d972e0de64ebf189bb16e245a5121ecb8371d2cfb099f3186999662d2b75273f              588 Packages.gz
- 2a59689bb8cf26955bdebd1aabaad71647b661e4491fa7bb3f2aa13e78e8be89e230739ec508663874bb79970f3c0d496a6468a4c8ed85087bbc36bc711f2593               38 Release
+ 7b1cc9d788e7b7561d84d76a2cafe4aa60aef2225a639404e224773882c1902bf168f752d51d596fdb6cb1ed27841efc15f3259ff99f09192ecb7559c7d774dc              588 Packages.gz
+ 8dc776ce454280dbb55a68880c1912ab84621f03c73eb181b5e70f623489cd4fdd94502f917db1081eba8dc09307a87ecd8f0797d5c884865e2dd3de8e0c3add               38 Release
